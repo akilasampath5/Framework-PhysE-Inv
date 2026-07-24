@@ -1,10 +1,10 @@
-# Framework-PhysE-Inv: Physics-Encoded Inverse Modeling for Arctic Snow Depth Estimation
+# PhysE-Inv: Physics-Encoded Inverse Modeling for Arctic Snow Depth Estimation
 
 PhysE-Inv is a physics-encoded inverse modeling framework that combines LSTM sequence modeling, multi-head temporal attention, and contrastive learning to estimate latent snow-depth-related physical parameters from sparse ERA5 observations.
 
 ## Status
 
-**Under review**, 2025. Code will be fully released upon acceptance.
+**Accepted**, 2026
 
 ## Dataset
 
@@ -14,7 +14,7 @@ The Arctic sea ice dataset is publicly available at:
 ## Repository Structure
 
 ```
-Framework-PhysE-Inv/
+PhysE-Inv/
 ├── README.md
 ├── requirements.txt
 ├── src/
@@ -45,16 +45,17 @@ Framework-PhysE-Inv/
 
 ## Framework Overview
 
-PhysE-Inv frames snow depth estimation as a **surjective inverse problem**:
-- Multiple sub-grid physical configurations can produce identical ERA5 grid-cell observations
-- The framework recovers physically constrained latent parameters {w, b, c} grounded in the hydrostatic balance equation
-- Contrastive regularization stabilizes parameter estimation under sparse observations
+PhysE-Inv combines deep sequential learning with physics-encoded parameter estimation for sparse inverse modeling.
+
+- Infers a snow depth proxy from indirectly related reanalysis variables.
+- Learns three physics-encoded parameters through a structured prior.
+- Uses contrastive learning to improve robustness under limited observations.
 
 ## Installation
 
 ```bash
-git clone https://github.com/akilasampath5/Framework-PhysE-Inv.git
-cd Framework-PhysE-Inv
+git clone https://github.com/akilasampath5/PhysE-Inv.git
+cd PhysE-Inv
 pip install -r requirements.txt
 ```
 
@@ -80,3 +81,7 @@ See notebooks for full training and evaluation examples.
 
 Physics-Informed Machine Learning · Inverse Modeling · Arctic Snow Depth ·
 Contrastive Learning · LSTM · Attention · ERA5 · Sea Ice
+
+# Download Data
+The work can be reproduced using the Arctic sea ice dataset downloaded from this link: 
+https://zenodo.org/records/15665532
